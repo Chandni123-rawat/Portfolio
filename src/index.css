@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #050507;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(244, 114, 182, 0.35);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(236, 72, 153, 0.6);
+  }
+}
+
+.bg-dots-dark {
+  background-color: #050507;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-dots-light {
+  background-color: #fff9fb;
+  background-image: radial-gradient(rgba(219, 39, 119, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.pink-glow-btn {
+  box-shadow: 0 0 28px rgba(244, 114, 182, 0.45);
+}
+
+.pink-glow-btn:hover {
+  box-shadow: 0 0 36px rgba(236, 72, 153, 0.65);
+}
+
+@keyframes blinkCaret {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-caret {
+  animation: blinkCaret 0.9s step-end infinite;
+}
