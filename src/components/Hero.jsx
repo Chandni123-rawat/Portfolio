@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ArrowDown, Download, Github, Linkedin, Code2 } from 'lucide-react';
+import { ArrowDown, FileText, Github, Linkedin, Code2 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Hero({ isDark }) {
@@ -81,14 +81,16 @@ export default function Hero({ isDark }) {
 
           <a
             href={person.resumeUrl}
+            target="_blank"
+            rel="noreferrer"
             className={`inline-flex items-center gap-2 rounded-xl border px-6 py-3 text-sm font-semibold transition-colors ${
               isDark
                 ? 'border-zinc-800 bg-[#0d0d11] text-white hover:border-pink-500/40 hover:bg-zinc-900'
                 : 'border-pink-200 bg-white text-zinc-900 hover:border-pink-400 hover:bg-pink-50'
             }`}
           >
-            <Download className="h-4 w-4" />
-            Download Resume
+            <FileText className="h-4 w-4" />
+            Resume
           </a>
         </div>
 

@@ -12,7 +12,7 @@ export const portfolioData = {
     roleLine: 'Computer Science Engineering Student | Full Stack Developer | AI Engineer',
     email: 'chandnirawat73@gmail.com',
     phone: '+91 9792039968',
-    resumeUrl: '#contact',
+    resumeUrl: '/Chandni_Rawat_Resume.pdf',
     education: [
       {
         institution: 'GLA University, Mathura',
