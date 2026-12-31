@@ -91,6 +91,21 @@ export default function Projects({ isDark }) {
                 >
                   {project.description}
                 </p>
+
+                {project.highlights && (
+                  <ul
+                    className={`mt-4 space-y-1.5 text-xs leading-relaxed ${
+                      isDark ? 'text-zinc-300' : 'text-zinc-700'
+                    }`}
+                  >
+                    {project.highlights.map((hl) => (
+                      <li key={hl} className="flex items-start gap-2">
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-pink-400" />
+                        <span>{hl}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
 
               <div className="mt-6">

@@ -72,7 +72,7 @@ export default function Contact({ isDark }) {
                     : 'border-pink-200 bg-pink-50'
                 }`}
               >
-                <span className="text-xs font-medium text-pink-400">Email</span>
+                <span className="text-xs font-medium text-pink-400">Email &amp; Phone</span>
                 <div className="mt-1.5 flex items-center justify-between gap-2">
                   <a
                     href={`mailto:${person.email}`}
@@ -106,6 +106,9 @@ export default function Contact({ isDark }) {
                     )}
                   </button>
                 </div>
+                <p className="mt-2 font-[var(--font-mono)] text-xs text-zinc-400">
+                  {person.phone}
+                </p>
               </div>
             </div>
 
